@@ -1,0 +1,13 @@
+target_name,variant_pair,n_common_test_rows,spearman_rank_correlation,jaccard_top_20_percent,jaccard_top_10_percent,common_universe_note
+high_ber_top_10_percent,tight_vs_current,123595,0.9972115064574563,0.9591820559562495,0.9479905437352246,common rows = tight-variant test rows (variants are nested filters)
+high_ber_top_10_percent,current_vs_loose,123595,0.9968332781026161,0.9607360989926231,0.949988167547527,common rows = tight-variant test rows (variants are nested filters)
+high_ber_top_10_percent,tight_vs_loose,123595,0.9974477933098143,0.950755632719094,0.9463034406739627,common rows = tight-variant test rows (variants are nested filters)
+high_ber_top_20_percent,tight_vs_current,123595,0.9988221697822794,0.9509095931494416,0.9323067302431017,common rows = tight-variant test rows (variants are nested filters)
+high_ber_top_20_percent,current_vs_loose,123595,0.9988530319995195,0.9594150053505608,0.943243455703168,common rows = tight-variant test rows (variants are nested filters)
+high_ber_top_20_percent,tight_vs_loose,123595,0.9988388461024494,0.9547665177335811,0.9368487032829272,common rows = tight-variant test rows (variants are nested filters)
+high_co2_top_10_percent,tight_vs_current,123595,0.9967495696257281,0.9672900915240749,0.9437018399119358,common rows = tight-variant test rows (variants are nested filters)
+high_co2_top_10_percent,current_vs_loose,123595,0.9973401810270857,0.9755444555444556,0.9561604811268497,common rows = tight-variant test rows (variants are nested filters)
+high_co2_top_10_percent,tight_vs_loose,123595,0.9968045580336314,0.9627600444656186,0.9404976842766308,common rows = tight-variant test rows (variants are nested filters)
+high_co2_top_20_percent,tight_vs_current,123595,0.9989667261132511,0.9572429629043113,0.9478370498778662,common rows = tight-variant test rows (variants are nested filters)
+high_co2_top_20_percent,current_vs_loose,123595,0.9991987073939601,0.9607360989926231,0.94492525570417,common rows = tight-variant test rows (variants are nested filters)
+high_co2_top_20_percent,tight_vs_loose,123595,0.999015683575938,0.9608916389021102,0.9581749049429658,common rows = tight-variant test rows (variants are nested filters)

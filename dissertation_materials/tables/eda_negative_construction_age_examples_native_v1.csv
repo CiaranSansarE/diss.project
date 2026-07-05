@@ -1,0 +1,70 @@
+countyname,dwellingtypedescr,year_of_construction,assessment_year,construction_age,berrating,co2rating,groundfloorarea_sq_m,mainspaceheatingfuel,mainwaterheatingfuel,dateofassessment_raw
+Co. Sligo,House,2010,2009,-1,116.4,7.71,331.02,Wood Logs,Wood Logs,May 27 2009 12:00AM
+Co. Dublin,Mid-terrace house,2011,2010,-1,99.09,19.22,154.74,Mains Gas,Mains Gas,Nov 8 2010 12:00AM
+Co. Westmeath,Detached house,2021,2020,-1,40.87,8.04,263.68,Electricity,Electricity,Jan 22 2020 12:00AM
+Co. Cork,Top-floor apartment,2021,2020,-1,45.5,8.95,253.48,Electricity,Electricity,Aug 26 2020 12:00AM
+Co. Laois,Detached house,2021,2020,-1,27.84,3.56,285.26,Electricity,Electricity,Mar 31 2020 12:00AM
+Co. Waterford,Detached house,2022,2020,-2,33.86,3.88,208.4,Electricity,Electricity,Nov 18 2020 12:00AM
+Co. Tipperary,Detached house,2022,2021,-1,60.22,7.71,268.06,Electricity,Electricity,Dec 3 2021 12:00AM
+Co. Sligo,Detached house,2023,2022,-1,39.22,5.02,216.878,Electricity,Electricity,Feb 23 2022 12:00AM
+Dublin 16,End of terrace house,2023,2022,-1,88.59,17.46,96.02,Mains Gas,Mains Gas,Aug 17 2022 12:00AM
+Co. Kildare,Detached house,2021,2020,-1,23.38,2.99,208.98,Electricity,Electricity,Oct 14 2020 12:00AM
+Co. Offaly,Detached house,2024,2023,-1,34.66,4.44,262.0,Electricity,Electricity,Feb 28 2023 12:00AM
+Co. Offaly,Detached house,2025,2023,-2,28.48,3.65,264.45,Electricity,Electricity,Jun 8 2023 12:00AM
+Co. Westmeath,Detached house,2023,2020,-3,50.66,8.57,235.3,Electricity,Electricity,Nov 2 2020 12:00AM
+Co. Mayo,Detached house,2023,2021,-2,44.24,7.1,187.58,Electricity,Electricity,Dec 15 2021 12:00AM
+Co. Offaly,Detached house,2022,2021,-1,47.79,6.12,204.7,Electricity,Electricity,Oct 18 2021 12:00AM
+Co. Wexford,Detached house,2025,2024,-1,46.35,5.93,211.7,Electricity,Electricity,Apr 9 2024 12:00AM
+Co. Wexford,Detached house,2025,2024,-1,45.64,5.84,175.48,Electricity,Electricity,Apr 19 2024 12:00AM
+Co. Offaly,Detached house,2021,2020,-1,19.92,2.55,214.0,Electricity,Electricity,Apr 14 2020 12:00AM
+Co. Offaly,Detached house,2025,2023,-2,98.89,24.86,204.5,Heating Oil,Heating Oil,May 15 2023 12:00AM
+Co. Donegal,Detached house,2025,2023,-2,3.95,0.51,255.97,Electricity,Electricity,Apr 24 2023 12:00AM
+Co. Offaly,Detached house,2025,2024,-1,41.89,5.36,158.95,Electricity,Electricity,Mar 12 2024 12:00AM
+Co. Dublin,Detached house,2025,2023,-2,36.71,4.7,240.18,Electricity,Electricity,Sep 6 2023 12:00AM
+Co. Galway,Detached house,2023,2022,-1,46.9,6.0,155.17,Electricity,Electricity,Nov 1 2022 12:00AM
+Co. Tipperary,Detached house,2025,2024,-1,27.91,3.57,257.0,Electricity,Electricity,Mar 26 2024 12:00AM
+Co. Offaly,Detached house,2025,2022,-3,33.43,4.28,266.0,Electricity,Electricity,Feb 21 2022 12:00AM
+Waterford City,Detached house,2025,2024,-1,40.09,5.13,168.0,Electricity,Electricity,Dec 12 2024 12:00AM
+Co. Offaly,Detached house,2024,2023,-1,26.83,3.43,284.0,Electricity,Electricity,Oct 11 2023 12:00AM
+Co. Wexford,Detached house,2026,2024,-2,36.58,4.68,133.0,Electricity,Electricity,Mar 19 2024 12:00AM
+Co. Carlow,Detached house,2026,2024,-2,46.17,7.56,162.8,Electricity,Electricity,Jan 20 2024 12:00AM
+Galway City,Top-floor apartment,2025,2024,-1,38.01,4.87,100.0,Electricity,Electricity,Aug 10 2024 12:00AM
+Co. Mayo,Detached house,2023,2021,-2,52.72,6.75,255.11,Electricity,Electricity,Feb 1 2021 12:00AM
+Co. Offaly,Detached house,2025,2024,-1,37.97,4.86,235.0,Electricity,Electricity,Mar 12 2024 12:00AM
+Co. Kildare,Detached house,2025,2023,-2,61.05,7.81,215.1,Electricity,Electricity,Jun 8 2023 12:00AM
+Co. Offaly,Detached house,2025,2024,-1,30.34,3.88,224.4,Electricity,Electricity,Jan 4 2024 12:00AM
+Co. Offaly,Detached house,2026,2024,-2,35.43,4.53,225.0,Electricity,Electricity,Feb 13 2024 12:00AM
+Co. Wexford,Detached house,2026,2024,-2,26.65,2.99,305.9,,,Mar 29 2024 12:00AM
+Co. Offaly,Detached house,2024,2022,-2,33.76,5.61,254.15,Electricity,Electricity,Oct 5 2022 12:00AM
+Co. Offaly,Detached house,2025,2024,-1,29.32,3.75,224.1,Electricity,Electricity,Mar 5 2024 12:00AM
+Co. Offaly,Detached house,2025,2024,-1,32.8,5.47,308.75,Electricity,Electricity,Mar 4 2024 12:00AM
+Co. Cavan,Semi-detached house,2024,2023,-1,85.25,19.56,99.56,Heating Oil,Heating Oil,May 30 2023 12:00AM
+Co. Offaly,Detached house,2023,2021,-2,29.14,3.73,249.85,Electricity,Electricity,Mar 13 2021 12:00AM
+Co. Wexford,Detached house,2025,2023,-2,35.27,4.51,252.0,Electricity,Electricity,Mar 21 2023 12:00AM
+Co. Wicklow,Detached house,2025,2024,-1,37.51,12.17,322.33,Heating Oil,Heating Oil,Jan 29 2024 12:00AM
+Co. Kilkenny,Detached house,2025,2024,-1,4.33,1.98,249.75,Electricity,Electricity,Apr 2 2024 12:00AM
+Co. Donegal,Semi-detached house,2025,2024,-1,57.05,12.08,139.78,Heating Oil,Heating Oil,Apr 17 2024 12:00AM
+Co. Carlow,Detached house,2026,2023,-3,57.84,19.4,180.3,Heating Oil,Heating Oil,Aug 30 2023 12:00AM
+Co. Wexford,Detached house,2025,2023,-2,29.12,3.73,234.7,Electricity,Electricity,May 18 2023 12:00AM
+Co. Laois,Detached house,2023,2022,-1,17.29,2.21,157.88,Electricity,Electricity,Jul 18 2022 12:00AM
+Co. Wexford,Detached house,2024,2023,-1,5.28,0.68,191.12,Electricity,Electricity,May 30 2023 12:00AM
+Co. Limerick,Detached house,2015,2014,-1,67.25,13.88,346.3,Mains Gas,Mains Gas,Feb 10 2014 12:00AM
+Co. Cork,Detached house,2021,2020,-1,61.06,12.01,183.84,Electricity,Electricity,Aug 6 2020 12:00AM
+Co. Westmeath,Detached house,2025,2023,-2,65.93,11.55,213.15,Electricity,Electricity,Mar 29 2023 12:00AM
+Co. Offaly,Detached house,2021,2020,-1,55.68,9.91,232.0,Electricity,Electricity,Apr 9 2020 12:00AM
+Co. Cork,End of terrace house,2024,2022,-2,39.66,5.08,107.0,Electricity,Electricity,Oct 1 2022 12:00AM
+Co. Louth,Detached house,2024,2023,-1,39.64,5.07,219.23,Electricity,Electricity,Sep 14 2023 12:00AM
+Co. Kilkenny,Detached house,2023,2021,-2,32.3,4.13,228.48,Electricity,Electricity,Apr 15 2021 12:00AM
+Co. Wexford,Detached house,2024,2023,-1,36.99,4.73,222.94,Electricity,Electricity,Jul 4 2023 12:00AM
+Co. Wexford,Detached house,2025,2023,-2,58.03,7.43,196.24,Electricity,Electricity,Apr 1 2023 12:00AM
+Co. Offaly,Detached house,2024,2021,-3,40.6,5.2,165.6,Electricity,Electricity,Dec 8 2021 12:00AM
+Co. Laois,Detached house,2022,2021,-1,74.56,11.67,184.28,Electricity,Electricity,Nov 29 2021 12:00AM
+Co. Wexford,Detached house,2025,2020,-5,41.83,5.35,205.0,Electricity,Electricity,Sep 2 2020 12:00AM
+Co. Offaly,Detached house,2024,2023,-1,41.75,5.34,184.0,Electricity,Electricity,Jun 8 2023 12:00AM
+Co. Offaly,Detached house,2025,2022,-3,42.62,7.15,234.8,Electricity,Electricity,Apr 14 2022 12:00AM
+Co. Offaly,Detached house,2024,2023,-1,49.0,8.3,214.0,Electricity,Electricity,Jul 25 2023 12:00AM
+Co. Wexford,Detached house,2025,2024,-1,36.71,4.7,266.36,Electricity,Electricity,Apr 17 2024 12:00AM
+Co. Carlow,Detached house,2025,2024,-1,55.14,15.42,301.3,Heating Oil,Heating Oil,Feb 16 2024 12:00AM
+Co. Cork,Ground-floor apartment,2024,2020,-4,44.38,5.68,169.84,Electricity,Electricity,Apr 24 2020 12:00AM
+Co. Kildare,Detached house,2012,2011,-1,138.52,28.01,220.93,Mains Gas,Mains Gas,Oct 7 2011 12:00AM
+Co. Wexford,Detached house,2024,2022,-2,29.99,3.84,215.5,Electricity,Electricity,Aug 4 2022 12:00AM

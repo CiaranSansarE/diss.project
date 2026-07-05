@@ -1,0 +1,49 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/editor state
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+.agents/
+.codex/
+.Rhistory
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_dsa*
+
+# Large local data and generated artifacts
+data/
+outputs/
+dissertation_review_tmp/
+Dissertation use stuff/
+Dissertation Draft Tables and Charts/
+
+# Archives and temporary files
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tmp
+*.log

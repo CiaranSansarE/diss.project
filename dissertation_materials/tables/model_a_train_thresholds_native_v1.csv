@@ -1,0 +1,5 @@
+target_name,continuous_source_target,training_quantile,threshold_value,train_positive_count,train_row_count,train_positive_rate,threshold_rule
+high_ber_top_10_percent,berrating,0.9,402.57,85506,855030,0.10000350864881934,threshold learned from training set only and applied unchanged to all other splits
+high_ber_top_20_percent,berrating,0.8,313.44,171023,855030,0.20001988234330959,threshold learned from training set only and applied unchanged to all other splits
+high_co2_top_10_percent,co2rating,0.9,97.85,85511,855030,0.10000935639685157,threshold learned from training set only and applied unchanged to all other splits
+high_co2_top_20_percent,co2rating,0.8,73.16,171061,855030,0.20006432522835457,threshold learned from training set only and applied unchanged to all other splits

@@ -1,0 +1,13 @@
+model_target,model_short_name,feature_name,importance_mean,importance_std,rank,split_evaluated,sample_size,scoring,note
+high_ber_top_20_percent,high_ber_top20,construction_period,0.2520792882568581,0.007855178284367647,1,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_ber_top_20_percent,high_ber_top20,mainspaceheatingfuel,0.12381220275003291,0.011019497781664245,2,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_ber_top_20_percent,high_ber_top20,groundfloorarea_sq_m,0.12049646407781242,0.006976979050966645,3,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_ber_top_20_percent,high_ber_top20,dwellingtypedescr,0.07323960413273864,0.003621359720541458,4,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_ber_top_20_percent,high_ber_top20,mainwaterheatingfuel,0.03018273647712393,0.0031425450628738433,5,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_ber_top_20_percent,high_ber_top20,countyname,0.006661267812513616,0.0018291617164389352,6,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_co2_top_20_percent,high_co2_top20,mainspaceheatingfuel,0.21782515194527902,0.008447039335366835,1,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_co2_top_20_percent,high_co2_top20,construction_period,0.2167784080097285,0.007256381590376864,2,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_co2_top_20_percent,high_co2_top20,dwellingtypedescr,0.07221991236157592,0.0036978540564692776,3,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_co2_top_20_percent,high_co2_top20,groundfloorarea_sq_m,0.06578719903500985,0.007698373307374359,4,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_co2_top_20_percent,high_co2_top20,mainwaterheatingfuel,0.03324556637898477,0.004498630984624583,5,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.
+high_co2_top_20_percent,high_co2_top20,countyname,0.004772421177184039,0.0019303727039465639,6,test_2025,10000,average_precision,Permutation importance is a robustness check on the saved pipeline.

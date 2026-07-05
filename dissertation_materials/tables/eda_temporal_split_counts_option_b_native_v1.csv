@@ -1,0 +1,5 @@
+split_name,rule,row_count,percent_of_dataset,assessment_year_min,assessment_year_max,mean_berrating,median_berrating,mean_co2rating,median_co2rating,post_scale_change_count,post_scale_change_percent,construction_age_negative_count,construction_age_negative_percent
+train,assessment_year <= 2023,855080,74.274566,2009,2023,247.735362515788,213.38,57.37961264443093,47.59,0,0.0,50,0.005847
+validation,assessment_year == 2024,108381,9.414267,2024,2024,192.6221053505688,165.46,41.77052121681844,34.35,0,0.0,19,0.017531
+test,assessment_year == 2025,123994,10.770455,2025,2025,195.34329548203945,165.55,42.89637063083698,34.6,0,0.0,0,0.0
+sensitivity_holdout,assessment_year == 2026,63787,5.540712,2026,2026,193.39840045777353,166.87,41.88068007587752,34.33,6821,10.693401,0,0.0

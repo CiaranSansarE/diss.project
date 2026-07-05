@@ -1,0 +1,2 @@
+check_name,construction_age_negative_count,construction_age_negative_percent,construction_age_missing_count,construction_age_missing_percent,recommendation
+construction_age_quality,69,0.005994,0,0.0,"Keep negative-age rows documented in cleaned data, but exclude them from the Model A modelling view."

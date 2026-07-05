@@ -1,0 +1,7 @@
+signature_type,split,row_count,rows_with_training_set_twin,percent_rows_with_training_set_twin,rows_without_training_set_twin
+main_model_signature,test,123994,95116,76.7102,28878
+stricter_signature,test,123994,50124,40.4245,73870
+loose_signature,test,123994,121166,97.7192,2828
+main_model_signature,sensitivity_holdout,63787,43373,67.9966,20414
+stricter_signature,sensitivity_holdout,63787,23388,36.6658,40399
+loose_signature,sensitivity_holdout,63787,56535,88.6309,7252

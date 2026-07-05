@@ -1,0 +1,11 @@
+model_file,model_class,categorical_encoder,encoder_params,conclusion
+model_a_logistic_high_ber_top_10_native_v1.joblib,Pipeline,OneHotEncoder,"{'handle_unknown': 'ignore', 'sparse_output': True}",fair linear benchmark (one-hot encoded categoricals)
+model_a_logistic_high_ber_top_20_native_v1.joblib,Pipeline,OneHotEncoder,"{'handle_unknown': 'ignore', 'sparse_output': True}",fair linear benchmark (one-hot encoded categoricals)
+model_a_logistic_high_co2_top_10_native_v1.joblib,Pipeline,OneHotEncoder,"{'handle_unknown': 'ignore', 'sparse_output': True}",fair linear benchmark (one-hot encoded categoricals)
+model_a_logistic_high_co2_top_20_native_v1.joblib,Pipeline,OneHotEncoder,"{'handle_unknown': 'ignore', 'sparse_output': True}",fair linear benchmark (one-hot encoded categoricals)
+model_a_hgb_high_ber_top_10_native_v1.joblib,Pipeline,OrdinalEncoder,"{'handle_unknown': 'use_encoded_value', 'unknown_value': -1}",expected for tree-based model (ordinal encoding is appropriate)
+model_a_hgb_high_ber_top_20_native_v1.joblib,Pipeline,OrdinalEncoder,"{'handle_unknown': 'use_encoded_value', 'unknown_value': -1}",expected for tree-based model (ordinal encoding is appropriate)
+model_a_hgb_high_co2_top_10_native_v1.joblib,Pipeline,OrdinalEncoder,"{'handle_unknown': 'use_encoded_value', 'unknown_value': -1}",expected for tree-based model (ordinal encoding is appropriate)
+model_a_hgb_high_co2_top_20_native_v1.joblib,Pipeline,OrdinalEncoder,"{'handle_unknown': 'use_encoded_value', 'unknown_value': -1}",expected for tree-based model (ordinal encoding is appropriate)
+model_a_hgb_reg_berrating_native_v1.joblib,Pipeline,OrdinalEncoder,"{'handle_unknown': 'use_encoded_value', 'unknown_value': -1}",expected for tree-based model (ordinal encoding is appropriate)
+model_a_hgb_reg_co2rating_native_v1.joblib,Pipeline,OrdinalEncoder,"{'handle_unknown': 'use_encoded_value', 'unknown_value': -1}",expected for tree-based model (ordinal encoding is appropriate)

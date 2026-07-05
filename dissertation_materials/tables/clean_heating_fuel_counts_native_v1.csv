@@ -1,0 +1,40 @@
+fuel_column,category,count,percent
+mainspaceheatingfuel,Heating Oil,452306,39.288525
+mainspaceheatingfuel,Mains Gas,418716,36.370806
+mainspaceheatingfuel,Electricity,199156,17.29923
+mainspaceheatingfuel,Solid Multi-Fuel,32880,2.856046
+mainspaceheatingfuel,<MISSING>,17915,1.556145
+mainspaceheatingfuel,Bulk LPG (propane or butane),14855,1.290346
+mainspaceheatingfuel,Manufactured Smokeless Fuel,7405,0.643218
+mainspaceheatingfuel,House Coal,2539,0.220544
+mainspaceheatingfuel,Wood Pellets (bulk supply for,1831,0.159046
+mainspaceheatingfuel,Bottled LPG,1264,0.109794
+mainspaceheatingfuel,Sod Peat,1104,0.095896
+mainspaceheatingfuel,Wood Logs,611,0.053073
+mainspaceheatingfuel,Wood Pellets (in bags for seco,306,0.02658
+mainspaceheatingfuel,Peat Briquettes,220,0.01911
+mainspaceheatingfuel,Wood Chips,67,0.00582
+mainspaceheatingfuel,Anthracite,61,0.005299
+mainspaceheatingfuel,Biodiesel from renewable sourc,3,0.000261
+mainspaceheatingfuel,Electricity - Standard Domesti,1,8.7e-05
+mainspaceheatingfuel,Bioethanol from renewable sour,1,8.7e-05
+mainspaceheatingfuel,None,1,8.7e-05
+mainwaterheatingfuel,Heating Oil,447565,38.876709
+mainwaterheatingfuel,Mains Gas,416284,36.159556
+mainwaterheatingfuel,Electricity,210525,18.286772
+mainwaterheatingfuel,Solid Multi-Fuel,30117,2.616044
+mainwaterheatingfuel,<MISSING>,17915,1.556145
+mainwaterheatingfuel,Bulk LPG (propane or butane),14795,1.285134
+mainwaterheatingfuel,Manufactured Smokeless Fuel,6175,0.536377
+mainwaterheatingfuel,House Coal,2395,0.208036
+mainwaterheatingfuel,Wood Pellets (bulk supply for,1763,0.153139
+mainwaterheatingfuel,Bottled LPG,1370,0.119002
+mainwaterheatingfuel,Sod Peat,1115,0.096852
+mainwaterheatingfuel,Wood Logs,548,0.047601
+mainwaterheatingfuel,Wood Pellets (in bags for seco,295,0.025624
+mainwaterheatingfuel,Peat Briquettes,216,0.018762
+mainwaterheatingfuel,Wood Chips,76,0.006602
+mainwaterheatingfuel,Anthracite,73,0.006341
+mainwaterheatingfuel,Biodiesel from renewable sourc,8,0.000695
+mainwaterheatingfuel,Bioethanol from renewable sour,6,0.000521
+mainwaterheatingfuel,None,1,8.7e-05

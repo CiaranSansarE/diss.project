@@ -1,0 +1,7 @@
+feature_name,role,feature_type,preprocessing_linear_models,preprocessing_hgb_models,leakage_risk,included_in_model_a_native_v1
+countyname,main_model_a_feature,categorical,explicit Missing category and one-hot encoding,explicit Missing category and ordinal encoding,low,yes
+dwellingtypedescr,main_model_a_feature,categorical,explicit Missing category and one-hot encoding,explicit Missing category and ordinal encoding,low,yes
+construction_period,main_model_a_feature,categorical,explicit Missing category and one-hot encoding,explicit Missing category and ordinal encoding,low,yes
+groundfloorarea_sq_m,main_model_a_feature,numeric,median imputation and scaling,median imputation,low,yes
+mainspaceheatingfuel,main_model_a_feature,categorical,explicit Missing category and one-hot encoding,explicit Missing category and ordinal encoding,low,yes
+mainwaterheatingfuel,main_model_a_feature,categorical,explicit Missing category and one-hot encoding,explicit Missing category and ordinal encoding,low,yes

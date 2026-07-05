@@ -1,0 +1,5 @@
+disagreement_category,count,percent_of_dataset,mean_berrating,median_berrating,mean_co2rating,median_co2rating,mean_groundfloorarea_sq_m,definition
+low_both_or_middle,888165,77.1484,177.18454916597705,179.54,38.53394644013218,38.45,125.27580247026171,"full-dataset percentile rank >= 0.80 (average ties), reproducing EDA logic"
+high_both,197377,17.1447,463.7819201832027,407.12,115.8953273177726,98.5,94.19481042877337,"full-dataset percentile rank >= 0.80 (average ties), reproducing EDA logic"
+high_ber_not_high_co2,32856,2.854,337.6317485390796,324.24,61.000836376917455,63.28,84.41684170318968,"full-dataset percentile rank >= 0.80 (average ties), reproducing EDA logic"
+high_co2_not_high_ber,32844,2.8529,282.1094455608331,286.24,75.44170990135184,73.32,114.36699305809279,"full-dataset percentile rank >= 0.80 (average ties), reproducing EDA logic"

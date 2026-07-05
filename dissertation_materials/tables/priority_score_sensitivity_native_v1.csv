@@ -1,0 +1,11 @@
+check,comparison,n_rows,spearman_vs_baseline,p1_jaccard_vs_baseline,detail
+weight_perturbation,w=0.3_vs_baseline_w=0.5,1151242,0.9974067755534626,0.9467176211472368,
+weight_perturbation,w=0.4_vs_baseline_w=0.5,1151242,0.9993488659415194,0.9728723518197202,
+weight_perturbation,w=0.5_vs_baseline_w=0.5,1151242,1.0,1.0,
+weight_perturbation,w=0.6_vs_baseline_w=0.5,1151242,0.9993511348750609,0.9720106030824308,
+weight_perturbation,w=0.7_vs_baseline_w=0.5,1151242,0.9974229287320312,0.9434559481405203,
+score_basis,minmax_raw_value_vs_percentile_rank (w=0.5 both),1151242,0.9991971312629611,0.9680495070238945,
+outlier_cap_interaction,tight_vs_current,1146030 vs 1151242,,0.9600486327375112,score and bands recomputed within each variant; ids are canonical_row_id
+outlier_cap_interaction,current_vs_loose,1151242 vs 1152325,,0.9915791657840929,score and bands recomputed within each variant; ids are canonical_row_id
+outlier_cap_interaction,tight_vs_loose,1146030 vs 1152325,,0.9519684404074891,score and bands recomputed within each variant; ids are canonical_row_id
+ber_only_comparison,combined_score_P1_vs_top20_by_berrating,1151242,0.9844114674263515,0.856902058197303,"P1 n=230,249; BER-top-20% n=230,233; enter P1 (not in BER-only set) 17,751; leave (BER-only set, not P1) 17,735"

@@ -1,0 +1,6 @@
+priority_band,band_meaning,score_lower_edge,score_upper_edge,edge_rule
+P1,highest priority (top 20% of scores),0.7958340644278094,0.99999956568645,"pandas qcut quintiles; lower edge exclusive, upper inclusive (lowest edge inclusive)"
+P2,middle band,0.5939990028160893,0.7958340644278094,"pandas qcut quintiles; lower edge exclusive, upper inclusive (lowest edge inclusive)"
+P3,middle band,0.4003005015452876,0.5939990028160893,"pandas qcut quintiles; lower edge exclusive, upper inclusive (lowest edge inclusive)"
+P4,middle band,0.20943650422760812,0.4003005015452876,"pandas qcut quintiles; lower edge exclusive, upper inclusive (lowest edge inclusive)"
+P5,lowest priority (bottom 20% of scores),2.3887245253387213e-06,0.20943650422760812,"pandas qcut quintiles; lower edge exclusive, upper inclusive (lowest edge inclusive)"

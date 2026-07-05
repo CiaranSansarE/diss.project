@@ -1,0 +1,7 @@
+feature_name,ber_top20_mean_abs_shap,ber_rank,co2_top20_mean_abs_shap,co2_rank,interpretation_note
+construction_period,1.8586547499223536,1,1.8146301885325344,1,Same rank in BER and CO2 top-20 models.
+mainwaterheatingfuel,0.809219154853964,2,0.7533724777624521,2,Same rank in BER and CO2 top-20 models.
+groundfloorarea_sq_m,0.3896057393105053,3,0.6810197079446743,3,Same rank in BER and CO2 top-20 models.
+dwellingtypedescr,0.38281801360531165,4,0.36022012670965436,5,Relatively more important in the BER top-20 model.
+mainspaceheatingfuel,0.32071103705726095,5,0.5669361297568581,4,Relatively more important in the CO2 top-20 model.
+countyname,0.0906499872324669,6,0.08232608090162416,6,Same rank in BER and CO2 top-20 models.

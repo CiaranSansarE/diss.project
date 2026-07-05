@@ -1,0 +1,249 @@
+column_name,feature_group,leakage_risk,model_a_allowed,model_b_candidate,notes
+countyname,restricted_screening_features,low,yes,yes,Main low-information Model A feature.
+dwellingtypedescr,restricted_screening_features,low,yes,yes,Main low-information Model A feature.
+year_of_construction,restricted_screening_sensitivity_features,low,sensitivity,yes,Sensitivity-only for Model A.
+typeofrating,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+energyrating,targets,high,no,no,Target or rating outcome; do not use as predictor.
+berrating,targets,high,no,no,Target or rating outcome; do not use as predictor.
+groundfloorarea_sq_m,restricted_screening_features,low,yes,yes,Main low-information Model A feature.
+uvaluewall,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+uvalueroof,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+uvaluefloor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+uvaluewindow,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+uvaluedoor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+wallarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+roofarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+floorarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+windowarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+doorarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+nostoreys,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+co2rating,targets,high,no,no,Target or rating outcome; do not use as predictor.
+mainspaceheatingfuel,restricted_screening_features,low,yes,yes,Main low-information Model A feature.
+mainwaterheatingfuel,restricted_screening_features,low,yes,yes,Main low-information Model A feature.
+hsmainsystemefficiency,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+multidwellingmprn,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+tgdledition,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+mpcdervalue,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+hseffadjfactor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+hssupplheatfraction,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+hssupplsystemeff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+whmainsystemeff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+wheffadjfactor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+supplshfuel,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+supplwhfuel,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+shrenewableresources,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+whrenewableresources,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+noofchimneys,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+noofopenflues,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+nooffansandvents,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+nooffluelessgasfires,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+draftlobby,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+ventilationmethod,restricted_screening_sensitivity_features,medium,sensitivity,yes,Sensitivity-only for Model A.
+fanpowermanudeclaredvalue,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+heatexchangereff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+structuretype,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+suspendedwoodenfloor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+percentagedraughtstripped,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+noofsidessheltered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+permeabilitytest,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+permeabilitytestresult,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+tempadjustment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+heatsystemcontrolcat,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+heatsystemresponsecat,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+nocentralheatingpumps,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+chboilerthermostatcontrolled,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+nooilboilerheatingpumps,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+obboilerthermostatcontrolled,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+obpumpinsidedwelling,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+nogasboilerheatingpumps,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+warmairheatingsystem,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+undergroundheating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+groundflooruvalue,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+distributionlosses,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+storagelosses,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+manulossfactoravail,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+solarhotwaterheating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+elecimmersioninsummer,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+combiboiler,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+keephotfacility,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+waterstoragevolume,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+declaredlossfactor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+tempfactorunadj,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+tempfactormultiplier,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+insulationtype,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+insulationthickness,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+primarycircuitloss,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+combiboileraddloss,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+elecconsumpkeephot,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+aperturearea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+zerolosscollectoreff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+collectorheatlosscoeff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+annualsolarradiation,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+overshadingfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+cylinderstat,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+solarstoragevolume,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+volumeofpreheatstore,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+combinedcylinder,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+electricityconsumption,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+swhpumpsolarpowered,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+chargingbasisheatconsumed,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+gsdhssupplheatfraction,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+gsdhssupplsystemeff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+distlossfactor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+chpunitheatfraction,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+chpsystemtype,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+chpeleceff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+chpheateff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+chpfueltype,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+supplhsfueltypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+gsdshrenewableresources,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+gsdwhrenewableresources,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+solarheatfraction,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+deliveredlightingenergy,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+deliveredenergypumpsfans,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+deliveredenergymainwater,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+deliveredenergymainspace,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+primaryenergylighting,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+primaryenergypumpsfans,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+primaryenergymainwater,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+primaryenergymainspace,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+co2lighting,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+co2pumpsfans,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+co2mainwater,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+co2mainspace,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+groundfloorarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+groundfloorheight,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+firstfloorarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+firstfloorheight,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondfloorarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondfloorheight,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdfloorarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdfloorheight,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thermalbridgingfactor,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thermalmasscategory,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+predominantrooftypearea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+predominantrooftype,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+lowenergylightingpercent,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+totaldeliveredenergy,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+deliveredenergysecondaryspace,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+deliveredenergysupplementarywater,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+livingareapercent,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+co2secondaryspace,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+co2supplementarywater,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+primaryenergysecondaryspace,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+primaryenergysupplementarywater,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+hesschemeupgrade,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+roominroofarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+purposeofrating,restricted_screening_sensitivity_features,medium,sensitivity,yes,Sensitivity-only for Model A.
+dateofassessment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenergytypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenergytype_description,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerprodcomment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerproddelivered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstpartltotalcontribution,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerprodconvfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerprodco2emissionfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerconsumedcomment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerconsumeddelivered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerconsumedconvfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstenerconsumedco2emissionfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenergytypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenergytype_description,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerprodcomment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerproddelivered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondpartltotalcontribution,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerprodconvfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerprodco2emissionfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerconsumedcomment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerconsumeddelivered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerconsumedconvfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondenerconsumedco2emissionfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenergytypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenergytype_description,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerprodcomment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerproddelivered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdpartltotalcontribution,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerprodconvfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerprodco2emissionfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerconsumedcomment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerconsumeddelivered,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerconsumedconvfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdenerconsumedco2emissionfactor,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstboilerfueltype,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+firstheatgenplanteff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+firstpercentageheat,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondboilerfueltype,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondheatgenplanteff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondpercentageheat,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdboilerfueltype,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdheatgenplanteff,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdpercentageheat,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+solarspaceheatingsystem,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+totalprimaryenergyfact,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+totalco2emissions,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+firstwalltype_description,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstwalldescription,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstwallarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+firstwalluvalue,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+firstwallissemiexposed,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstwallagebandid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+firstwalltypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondwalltype_description,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondwalldescription,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondwallarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondwalluvalue,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+secondwallissemiexposed,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondwallagebandid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+secondwalltypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdwalltype_description,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdwalldescription,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdwallarea,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdwalluvalue,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+thirdwallissemiexposed,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdwallagebandid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+thirdwalltypeid,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+sa_code,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+prob_smarea_error_0corr,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+prob_smarea_error_100corr,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+rer,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+renewepnren,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+renewepren,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+cpc,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+epc,high_leakage_exclude_from_predictive_models,high,no,no,Direct or near-direct BER calculation output; exclude from predictive feature sets.
+date_of_assessment_raw,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+date_of_assessment_parsed,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+assessment_year,restricted_screening_sensitivity_features,low,sensitivity,yes,Sensitivity-only for Model A.
+flag_assessment_year_invalid,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_after_ber_scale_change,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+date_of_assessment,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+dateofassessment_raw,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+dateofassessment_parsed,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+flag_existing_rating,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_ber_missing,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_co2_missing,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_ber_nonpositive,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_co2_negative,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_ber_extreme_high,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_co2_extreme_high,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_floor_area_missing,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_floor_area_nonpositive,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_floor_area_extreme_high,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_future_construction_year,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+flag_wall_uvalue_implausible,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_roof_uvalue_implausible,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_floor_uvalue_implausible,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_window_uvalue_implausible,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_hs_eff_extreme,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+flag_wh_eff_extreme,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+data_quality_issue_count,other_canonical_fields,medium,no,sensitivity,Review before modelling.
+construction_age,restricted_screening_sensitivity_features,medium,sensitivity,yes,Sensitivity-only for Model A.
+construction_period,restricted_screening_features,low,yes,yes,Main low-information Model A feature.
+floor_area_band,restricted_screening_sensitivity_features,low,sensitivity,yes,Sensitivity-only for Model A.
+is_electric_heating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+is_oil_heating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+is_lpg_heating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+is_gas_heating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+is_solid_fuel_heating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+is_biomass_heating,full_technical_explanatory_features,medium,no,yes,Detailed BER technical input; interpret cautiously in full technical model.
+uncertainty_penalty,priority_score_or_quality_features,low,no,sensitivity,"Derived quality, transparency, or priority-score support feature."
+temporal_sensitivity_flag_count,other_canonical_fields,medium,no,sensitivity,Review before modelling.

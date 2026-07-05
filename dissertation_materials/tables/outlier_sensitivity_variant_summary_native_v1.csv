@@ -1,0 +1,4 @@
+variant,ber_cap,co2_cap,rows_after_cleaning,rows_removed_by_ber_cap,rows_removed_by_co2_cap,modelling_rows,train_rows,validation_rows,test_rows,holdout_rows,threshold_high_ber_top_10_percent,test_prevalence_high_ber_top_10_percent,threshold_high_ber_top_20_percent,test_prevalence_high_ber_top_20_percent,threshold_high_co2_top_10_percent,test_prevalence_high_co2_top_10_percent,threshold_high_co2_top_20_percent,test_prevalence_high_co2_top_20_percent
+tight,1000.0,300.0,1146030,5511,792,1145961,850690,108071,123595,63605,396.1,0.06677454589586958,310.72,0.13303127149156518,96.1,0.05469476920587402,72.57,0.11672802297827582
+current,1500.0,500.0,1151242,1083,1,1151173,855030,108362,123994,63787,402.57,0.06646289336580802,313.44,0.13318386373534202,97.85,0.05476071422810781,73.16,0.11702985628336855
+loose,none,none,1152325,0,0,1152256,855860,108435,124099,63862,403.85,0.06667257592728386,313.95,0.13344990692914527,98.18,0.054915833326618264,73.29,0.11737403202282048

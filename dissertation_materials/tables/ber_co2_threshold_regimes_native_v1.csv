@@ -1,0 +1,9 @@
+regime,measure,quantile,threshold_value,basis_rows,basis
+descriptive_full_dataset,berrating,0.8,299.4,1151242,all cleaned native_v1 rows (2009-2026); used for disagreement cells and priority score
+descriptive_full_dataset,berrating,0.9,388.13,1151242,all cleaned native_v1 rows (2009-2026); used for disagreement cells and priority score
+descriptive_full_dataset,co2rating,0.8,69.47,1151242,all cleaned native_v1 rows (2009-2026); used for disagreement cells and priority score
+descriptive_full_dataset,co2rating,0.9,92.79,1151242,all cleaned native_v1 rows (2009-2026); used for disagreement cells and priority score
+model_training_period,berrating,0.9,402.57,855030,Model A training split only (assessment years <= 2023); used for the screening model targets
+model_training_period,berrating,0.8,313.44,855030,Model A training split only (assessment years <= 2023); used for the screening model targets
+model_training_period,co2rating,0.9,97.85,855030,Model A training split only (assessment years <= 2023); used for the screening model targets
+model_training_period,co2rating,0.8,73.16,855030,Model A training split only (assessment years <= 2023); used for the screening model targets

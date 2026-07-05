@@ -1,0 +1,14 @@
+step_number,rule,rows_before,rows_removed,rows_after,percent_removed_from_previous,percent_removed_from_start,rationale
+1,Keep existing ratings,1411418,254566,1156852,18.036188,18.036188,Keep TypeofRating == Existing.
+2,Remove missing target values,1156852,0,1156852,0.0,0.0,Remove rows with missing BerRating or CO2Rating.
+3,Remove non-positive BER ratings,1156852,3572,1153280,0.308769,0.253079,Remove rows with BerRating <= 0.
+4,Remove negative CO2 ratings,1153280,292,1152988,0.025319,0.020688,Remove rows with CO2Rating < 0.
+5,Remove extreme high BER ratings,1152988,1083,1151905,0.09393,0.076731,Remove rows with BerRating > 1500.
+6,Remove extreme high CO2 ratings,1151905,1,1151904,8.7e-05,7.1e-05,Remove rows with CO2Rating > 500.
+7,Remove missing or non-positive floor area,1151904,0,1151904,0.0,0.0,Remove rows with missing or non-positive GroundFloorArea(sq m).
+8,Remove extreme high floor area,1151904,52,1151852,0.004514,0.003684,Remove rows with GroundFloorArea(sq m) > 1000.
+9,Remove future construction years,1151852,3,1151849,0.00026,0.000213,Remove rows with Year_of_Construction > 2026.
+10,Remove invalid assessment years,1151849,607,1151242,0.052698,0.043006,"Remove rows with missing/unparseable assessment date, assessment_year < 2009, or assessment_year > 2026."
+11,Set implausible U-values to missing,1151242,0,1151242,0.0,0.0,Set U-values outside v2 plausibility thresholds to missing rather than removing rows. Cells set to missing: 92.
+12,Set extreme heating efficiency to missing,1151242,0,1151242,0.0,0.0,Set HSMainSystemEfficiency > 1000 to missing rather than removing rows. Cells set to missing: 1.
+13,Set extreme water heating efficiency to missing,1151242,0,1151242,0.0,0.0,Set WHMainSystemEff > 1000 to missing rather than removing rows. Cells set to missing: 4.
